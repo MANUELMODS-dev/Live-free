@@ -1,0 +1,6 @@
+{
+  "name": "Simulador de Live",
+  "description": "Un simulador interactivo de transmisiones en vivo estilo TikTok con inicio de sesión, comentarios, reacciones, moderación de usuarios y privilegios especiales para administradores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
